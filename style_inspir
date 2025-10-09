@@ -1,0 +1,52 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+form{
+    background-color: red;
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    flex-direction: column;
+    
+    
+}
+
+form div:not(las){
+    background-color: aqua;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 5px 0;
+}
+
+input{
+    padding: 10px;
+    flex: 1;
+    outline: 0;
+    border: 0;
+    background-color: transparent;
+}
+
+::placeholder{
+    text-transform: capitalize;
+    font-size: 12px;
+}
+
+textarea{
+    width:100%;
+    height: 200px;
+    outline: 0;
+    border: 0;
+    padding: 10px;
+}
