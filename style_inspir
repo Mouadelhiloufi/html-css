@@ -50,3 +50,15 @@ textarea{
     border: 0;
     padding: 10px;
 }
+
+
+
+
+.background_tick{
+    background-image: url("./images/backg.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+
+}
